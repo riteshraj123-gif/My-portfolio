@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="head-Cont">
+        <div class="nav">
+            <h3>Port<b><i>folio</i></b></h3>
+            <div class="btns">
+                <a href="#home" class="active a-btns" id="a-btn1">Home</a>
+                <a href="#project" class="a-btns" id="a-btn2">Projects</a>
+                <a href="#skills" class="a-btns" id="a-btn3">Skills</a>
+                <a href="#contact" class="a-btns" id="a-btn4">Contact</a>
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <section class="home" id="home">
+            <div class="hero-section">
+                <h2 class="hidden" data-anim="">Hi, I'm </h2>
+                <span>
+                    <h1><i>Ritesh Raj</i></h1>
+                    <h3>And I'm a
+                        <span class="typing"></span>
+                    </h3>
+                    <a href="mailto:riteshraj620951@gmail.com">
+                        <button>Connect</button>
+                    </a>
+                </span>
+
+            </div>
+            <div>
+                <nav class="img-box">
+                    <img src="DSC08219 copy.png" alt="">
+                </nav>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1GcZpqreek/"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/alpha_6100cam?igsh=cnR2NGZmNjN3eDNm"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/ritesh-raj-80128a376"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </section>
+        <section id="project">
+            <header>
+                <h1 class="hidden" data-anim="up">My Projects</h1>
+                <p class="hidden" data-anim="up">
+                    Here are some of the projects I've build while learning and improving my knowledge
+                </p>
+            </header>
+            <main class="project-container ">
+                <div class="project-cards hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card1.png" class="hidden" data-anim="up" alt="">
+
+                        <h2 class="hidden" data-anim="up">Portfolio Website</h2>
+                        <p class="hidden" data-anim="up">A responsive portfolio website <br>showcasing my skills,
+                            projects and <br> contact
+                            information</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns ">
+                            <button  onclick="openlink('http://127.0.0.1:5500/index.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card2  hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card2.png" class="hidden" data-anim="up">
+                        <h2 class="hidden" data-anim="up">Modern Calculator</h2>
+                        <p class="hidden" data-anim="up">A responsive calculator built <br>using HTML, css and
+                            javaScript <br>with a clear UI and
+                            smooth <br>interaction</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('http://127.0.0.1:5501/calculator.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card3 hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card3.png" class="hidden" data-anim="up" alt="">
+                        <h2 class="hidden" data-anim="up">Anlog Clock</h2>
+                        <p class="hidden" data-anim="up">A responsive anlog clock with <br> real-time hour, minutes and
+                            seconds <br>hand movenent</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('http://127.0.0.1:5501/anlogclock/anlogClock.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card4 hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card4.png" class="hidden" data-anim="up" alt="">
+                        <h2 class="hidden" data-anim="up">Form Validation</h2>
+                        <p class="hidden" data-anim="up">Interactive form validation <br>with real-time error messages
+                            and<br> smooth UI</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('http://127.0.0.1:5501/formVilidation/index.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card5 hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card5.png" class="hidden" data-anim="up" alt="">
+                        <h2 class="hidden" data-anim="up">To Do List website</h2>
+                        <p class="hidden" data-anim="up">Task management website with <br>add, edit, delete, and local
+                            storage <br> functionlity using
+                            js.</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns ">
+                            <button onclick="openlink('http://127.0.0.1:5501/MyToDoList/MyToDoList.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden " data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card6 hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card6.png" class="hidden" data-anim="up" alt="">
+                        <h2 class="hidden" data-anim="up">Tic Tac Toe Game </h2>
+                        <p class="hidden" data-anim="up">An interactive Tic Tac Toe game<br> with win detection and
+                            responsive<br>design</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('hhttp://127.0.0.1:5501/index.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card7 hidden" data-anim="up">
+                    <div class="img-container hidden">
+                        <video controls width="100%">
+                            <source src="card7.mp4" class="hidden" data-anim="up" type="video/mp4">
+                        </video>
+                        <h2 class="hidden" data-anim="up">Freshers Party</h2>
+                        <p class="hidden" data-anim="up">Creative video editing <br>with the smooth transitons and
+                            efftects<br> flimed & edited by me.
+                        </p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">Sony6100</h5>
+                            <h5 class="css">VN</h5>
+                            <h5 class="js">CapCut</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('http://127.0.0.1:5500/index.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+                <div class="project-cards project-card8 hidden" data-anim="up">
+                    <div class="img-container hidden" data-anim="up">
+                        <img src="card8.png" class="hidden" data-anim="up" alt="">
+                        <h2 class="hidden" data-anim="up">Gentertate QR</h2>
+                        <p class="hidden" data-anim="up">A responsive QR generator website <br>fast QR code generation in one 
+                             <br>click
+                            information</p>
+                        <span class="coding-lang hidden" data-anim="up">
+                            <h5 class="html">HTML</h5>
+                            <h5 class="css">CSS</h5>
+                            <h5 class="js">JavaScript</h5>
+                        </span>
+                        <nav class="card-btns">
+                            <button onclick="openlink('http://127.0.0.1:5501/genertateQr/Generate.html')" class="demo-btn hidden" data-anim="zoom-in">
+                                <img src="logo/b-link1.png" alt="">
+                                Live Demo
+                            </button>
+                            <button class="source-btn1 hidden" data-anim="zoom-in">
+                                <i class="fa-brands fa-github"></i>
+                                Source Code
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+            </main>
+        </section>
+
+        <section id="skills">
+            <header>
+                <h4 class="hidden" data-anim="up"> <span>My SKILLS</span></h4>
+
+                <p class="hidden" data-anim="up">
+                    WHAT I KNOW & WHAT I DO
+                </p>
+            </header>
+            <main class="skill-main">
+                <div class="programming-container">
+                    <h3 class="hidden" data-anim="up"> PROGRAMMING & DEVELOPMENT </h3>
+                    <nav class=" card-container">
+
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                HTML
+                            </h5>
+                            <img src="logo/html-5.png" alt="">
+                        </div>
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                CSS
+                            </h5>
+                            <img src="logo/css.png" alt="">
+                        </div>
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                JAVASCRIPT
+                            </h5>
+                            <img src="logo/js.png" alt="">
+                        </div>
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                C
+                            </h5>
+                            <img src="logo/c.png" alt="">
+                        </div>
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                C++
+                            </h5>
+                            <img src="logo/c++.png" alt="">
+                        </div>
+                        <div class="programming-card hidden" data-anim="zoom-in">
+                            <h5>
+                                JAVA
+                            </h5>
+                            <img src="logo/java1.png" alt="">
+                        </div>
+                    </nav>
+                    <div class="problem-solving-container hidden" data-anim="up">
+                        <h3 class="hidden" data-anim="up"><img src="logo/idea.png" alt="">
+                            PROBLEM SOLVING
+                        </h3>
+                        <div class="pst hidden" data-anim="up">
+                            <div>
+                                <img src="logo/pst.png" alt="">
+                                <span>
+                                    <h5>PROBLEM SOLVING</h5>
+                                    <P>Strong analytical thinking and logical approach <br>to solve problems efficently
+                                        and
+                                        optimize <br>solutions.
+                                    </P>
+                                </span>
+                            </div>
+
+                            <img src="logo/comp.png" class="comp" alt="">
+                        </div>
+                    </div>
+
+                    <div class="creative-container">
+                        <h3 class="hidden" data-anim="up"><img src="logo/cemera1.png" alt="">CREATIVE SKILLS</h3>
+                        <nav>
+                            <div class="card-box">
+                                <div class="cards  hidden" data-anim="up">
+                                    <img src="logo/camera.png" class="camera-png" alt="">
+                                    <h5>PHOTOGRAPHY</h5>
+                                    <p>
+                                        Capturing moments, telling <br>stories through camera <br>and creative vision.
+                                    </p>
+                                </div>
+                                <div class="cards  hidden" data-anim="up">
+                                    <img src="logo/editing.png" class="editing-png" alt="">
+                                    <h5>VIDEO EDITING</h5>
+                                    <p>
+                                        Editing raw footage into <br> engaging videos with smooth <br> transition and
+                                        effects
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="other-strength-box  hidden" data-anim="up">
+                                <h3> <img src="logo/star.png" alt="">OTHER STRENGTH</h3>
+                                <h4>
+                                    <img src="logo/pointer1.png" alt="">
+                                    Focused & Determined
+                                </h4>
+                                <h4>
+                                    <img src="logo/pointer2..png" alt="">
+                                    Time Management
+                                </h4>
+                                <h4>
+                                    <img src="logo/pointer3.png" alt="">
+                                    Quick learner
+                                </h4>
+                                <h4>
+                                    <img src="logo/pointer4.png" alt="">
+                                    Good Communication
+                                </h4>
+                                <h4>
+                                    <img src="logo/pointer5.png" alt="">
+                                    Creative Thinking
+                                </h4>
+                            </div>
+                        </nav>
+                    </div>
+
+                </div>
+
+            </main>
+        </section>
+        <section id="contact">
+            <header>
+                <h2 class="hidden" data-anim="up">Contact <b>Me</b></h2>
+                <p class="hidden" data-anim="up">Have a project in your mind or want together?<br>feel free to reach out
+                    to me </p>
+            </header>
+            <main>
+                <div class="contact-container hidden" data-anim="up">
+                    <div class="contact-details hidden" data-anim="up">
+                        <h3 class="hidden" data-anim="up">Let's <b>connect</b></h3>
+                        <p class="hidden" data-anim="up">I'm always open to disscussing new <br> projects, creative
+                            ideas or opportunities <br>to be
+                            part of your visions. </p>
+                        <div class="connect ">
+                            <a href="mailto:riteshraj620951@gmail.com " class="hidden" data-anim="up">
+                                <i class="fa-solid fa-envelope"></i>
+                                Email <br> riteshraj620951@gmail.com
+                            </a>
+                            <a href="tel:+916202639951" class="hidden" data-anim="up"><i class="fa-solid fa-phone "></i>
+                                Phone <br>+916202639951</a>
+                            <a href="#" class="hidden" data-anim="up"><i class="fa-solid fa-location-dot"></i>
+                                Location <br>Bihar</a>
+                            <a href="#" class="hidden" data-anim="up"><i class="fa-solid fa-clock"></i>
+                                Availability <br>Mon-Sat(10:00AM-8:00PM)</a>
+
+                        </div>
+                        <h3 class="hidden" data-anim="up"> Follow <b>me</b></h3>
+                        <nav class="social-icon hidden" data-anim="zoom-in">
+                            <a href="https://www.facebook.com/share/1GcZpqreek/"><i
+                                    class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/alpha_6100cam?igsh=cnR2NGZmNjN3eDNm"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/ritesh-raj-80128a376"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                        </nav>
+                    </div>
+                    <hr>
+                    <div class="send-me ">
+                        <h3 class="hidden" data-anim="up">Send Me a <b>Message</b> </h3>
+                        <p class="hidden" data-anim="up">Fill out the form below and I will get back to you. </p>
+                        <form id="contact-form">
+                            <div class="input-box">
+                                <input type="text" name="from_name" class="hidden" data-anim="up"
+                                    placeholder="Your Name" required>
+                                <input type="email" name="user_email" class="hidden" data-anim="up"
+                                    placeholder="Your Email" required>
+                                <input type="text" name="subject" class="hidden" data-anim="up" placeholder="Subject"
+                                    required>
+
+                                <div class="message-box hidden" data-anim="up">
+                                    <textarea name="message" placeholder="Your Message" required></textarea>
+                                </div>
+
+                                <div class="hidden" data-anim="zoom-in">
+                                    <button type="submit">
+                                        <i class="fa-brands fa-telegram"></i>
+                                        Send Message
+                                    </button>
+                                </div>
+                        </form>
+                    </div>
+
+                </div>
+                </div>
+            </main>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-box">
+            <nav>
+                <h2>Ritesh raj</h2>
+                <p>Frontend Developer & Desiger <br>building modern and responsive <br>design</p>
+                <div class="social-icon3">
+                    <a href="https://www.facebook.com/share/1GcZpqreek/"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/alpha_6100cam?igsh=cnR2NGZmNjN3eDNm"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/ritesh-raj-80128a376"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+
+                </div>
+            </nav>
+            <nav>
+                <h2>Quick Links</h2>
+                <div class="btn">
+                    <a href="#home" class="active a-btns3" id="a-btn01 ">> Home</a>
+                    <a href="#project" class="a-btns3" id="a-btn02">> Projects</a>
+                    <a href="#skills" class="a-btns3" id="a-btn03">> Skills</a>
+                    <a href="#contact" class="a-btns3" id="a-btn04">> Contact</a>
+                </div>
+
+            </nav>
+            <nav>
+                <h2>Services</h2>
+                <div class="services">
+                    <a href="#">> Web Design</a>
+                    <a href="#">> Frontend Development</a>
+                    <a href="#">> Responsive Design</a>
+                    <a href="#">> UI/UX Design</a>
+                    <a href="#">> Portfolio Design</a>
+                </div>
+            </nav>
+            <nav>
+                <h2>Contact info</h2>
+                <div class="connect2">
+                    <a href="mailto:riteshraj620951@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        Email
+                    </a>
+                    <a href="tel:+916202639951"><i class="fa-solid fa-phone"></i>
+                        Phone </a>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i>
+                        Location </a>
+            </nav>
+
+        </div>
+        <div class="footer">
+            <p><i class="fa-regular fa-copyright"></i> 2026 Ritesh Raj. All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
